@@ -21,7 +21,7 @@ export function CasosExito() {
     return (
         <section id="casos-exito" className="py-16">
             <div className="container mx-auto px-4">
-                <h2 className="text-3xl font-bold mb-8">Casos de Éxito</h2>
+                <h2 className="text-3xl font-bold mb-8">Nuestros casos de éxito</h2>
 
                 <Carousel
                     opts={{

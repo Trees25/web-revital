@@ -1,17 +1,16 @@
 "use client";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { CtaButton } from "../CtaButton";
 
 export function Hero() {
     return (
         <section className="relative overflow-hidden bg-ink text-paper">
-            {/* resplandor amarillo de fondo */}
             <div
                 aria-hidden
-                className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-ink" />
+                className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-ink"
+            />
 
-            <div className="relative mx-auto flex max-w-4xl flex-col items-center px-4 pb-16 pt-10 text-center md:pb-24 md:pt-16">
+            <div className="relative mx-auto flex max-w-4xl flex-col items-center px-4 pb-10 pt-10 text-center md:pb-14 md:pt-16">
                 <motion.div
                     initial={{ opacity: 0, y: -20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -31,10 +30,9 @@ export function Hero() {
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.7, delay: 0.15 }}
-                    className="mt-10 text-4xl font-black leading-tight tracking-tight md:text-6xl"
+                    className="mt-10 break-words text-2xl font-black leading-tight tracking-tight md:text-4xl"
                 >
-                    Lorem ipsum dolor sit amet, ceget.{" "}
-                    <span className="text-brand">olor sit amet</span> ipsum dolor sit
+                    Tu trabajo ocupa gran parte de tu día y tu físico es quien paga.
                 </motion.h1>
 
                 <motion.p
@@ -43,31 +41,10 @@ export function Hero() {
                     transition={{ duration: 0.7, delay: 0.3 }}
                     className="mt-6 max-w-2xl text-lg text-paper/75 md:text-xl"
                 >
-                    onsectetur adipiscing elit. Donec vulputate, mauris porttitor consequat sagit
+                    <span className="font-bold text-brand">REVITAL 90</span>, un método diseñado para
+                    profesionales que quieren recuperar su físico, mejorar su energía y construir
+                    hábitos que puedan mantener, incluso con una agenda exigente.
                 </motion.p>
-
-                {/* CTA con pulso suave */}
-                <motion.div
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{
-                        opacity: 1,
-                        scale: 1,
-                        boxShadow: [
-                            "0 0 0 0 rgba(255,213,0,0.5)",
-                            "0 0 0 18px rgba(255,213,0,0)",
-                        ],
-                    }}
-                    transition={{
-                        opacity: { delay: 0.5 },
-                        scale: { delay: 0.5 },
-                        boxShadow: { duration: 1.8, repeat: Infinity, delay: 1 },
-                    }}
-                    className="mt-10 rounded-full"
-                >
-                    <CtaButton className="h-14 rounded-full px-8 text-base md:text-lg" />
-                </motion.div>
-
-                <p className="mt-4 text-sm text-paper/50">Sin costo · Sin compromiso</p>
             </div>
         </section>
     );

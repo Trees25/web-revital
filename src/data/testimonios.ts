@@ -16,6 +16,7 @@ y se muestran los dos. Si no quieres video, borra la línea videoId y listo.
 */
 
 export const casosPrincipales: Testimonio[] = [
+    { nombre: "Agostina", foto: "/testimonios/Agostina.png", ajuste: "contain" },
     { nombre: "Fernando Garcia", foto: "/testimonios/FernandoGarcia.png", ajuste: "contain" },
     { nombre: "Nahuel Meissl", foto: "/testimonios/NahuelMeissl.png" },
     { nombre: "Marco Rampulla", foto: "/testimonios/MarcoRampullaFrente.png", posicion: "top" },
@@ -25,6 +26,7 @@ export const casosPrincipales: Testimonio[] = [
     { nombre: "Ernesto Piere", foto: "/testimonios/ErnestoPiere.png", ajuste: "contain" },
     { nombre: "Tomas", foto: "/testimonios/Tomas.jpg", posicion: "top" },
     { nombre: "Valentina", foto: "/testimonios/Valentina.jpg", ajuste: "contain" },
+    { nombre: "Gustavo", foto: "/testimonios/Gustavo.jpg", ajuste: "contain" },
 ];
 
 export const casosFinales: Testimonio[] = [
@@ -32,4 +34,6 @@ export const casosFinales: Testimonio[] = [
     { nombre: "Fernando Garcia", rol: "Cliente", video: "/testimonios/videos/fernandoGarcia.mp4", poster: "/testimonios/videos/fernandoGarcia.jpg" },
     { nombre: "Juan Manuel", rol: "Cliente", video: "/testimonios/videos/juanManuel.mp4", poster: "/testimonios/videos/juanManuel.jpg" },
     { nombre: "Alejandro", rol: "Cliente", video: "/testimonios/videos/alejandro.mp4", poster: "/testimonios/videos/alejandro.jpg" },
+    { nombre: "Cristian Apablaza", rol: "Cliente", video: "/testimonios/videos/CristianApablaza.mp4", poster: "/testimonios/videos/CristianApablaza.jpg" },
+    { nombre: "Cristian", rol: "Cliente", video: "/testimonios/videos/Cristian.mp4", poster: "/testimonios/videos/Cristian.jpg" },
 ];

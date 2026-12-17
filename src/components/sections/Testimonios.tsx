@@ -4,7 +4,6 @@ import Image from "next/image";
 import type { Testimonio } from "@/data/testimonios";
 import { VideoPlayer } from "../VideoPlayer";
 import { Reveal } from "../Reveal";
-import { CtaButton } from "../CtaButton";
 import {
     Carousel,
     CarouselContent,
@@ -42,7 +41,7 @@ export function Testimonios({ titulo, items, oscuro = false }: Props) {
 
     return (
         <section
-            className={`px-4 py-20 ${oscuro ? "bg-ink text-paper" : "bg-paper text-ink"}`}
+            className={`px-4 py-16 md:py-20 ${oscuro ? "bg-ink text-paper" : "bg-paper text-ink"}`}
         >
             <div className="mx-auto max-w-6xl">
                 <Reveal>
@@ -56,9 +55,9 @@ export function Testimonios({ titulo, items, oscuro = false }: Props) {
                             opts={{ align: "start", loop: false, dragFree: false }}
                         >
                             <CarouselContent className="-ml-4">
-                                {items.map((t) => (
+                                {items.map((t, i) => (
                                     <CarouselItem
-                                        key={t.nombre}
+                                        key={`${t.nombre}-${i}`}
                                         className="basis-[70%] pl-4 sm:basis-1/3 lg:basis-1/4"
                                     >
                                         <article
@@ -67,15 +66,17 @@ export function Testimonios({ titulo, items, oscuro = false }: Props) {
                                                 : "border-ink/10 bg-paper shadow-sm"
                                                 }`}
                                         >
-                                            {t.video && <VideoPlayer src={t.video} poster={t.poster} title={t.nombre} />}
+                                            {t.video && (
+                                                <VideoPlayer src={t.video} poster={t.poster} title={t.nombre} />
+                                            )}
 
                                             {t.foto && !t.video && (
-                                                <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-ink/5">
+                                                <div className="relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-ink/5">
                                                     <Image
                                                         src={t.foto}
                                                         alt={t.nombre}
                                                         fill
-                                                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 85vw"
+                                                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 70vw"
                                                         draggable={false}
                                                         className={t.ajuste === "contain" ? "object-contain" : "object-cover"}
                                                         style={{ objectPosition: t.posicion ?? "center" }}
@@ -105,8 +106,8 @@ export function Testimonios({ titulo, items, oscuro = false }: Props) {
                         </Carousel>
                     </div>
 
-                    {/* puntitos */}
-                    {total > 1 && (
+                    {/* puntitos (pocos casos) o contador (muchos casos) */}
+                    {total > 1 && total <= 8 && (
                         <div className="mt-6 flex justify-center gap-2">
                             {Array.from({ length: total }).map((_, i) => (
                                 <button
@@ -123,11 +124,12 @@ export function Testimonios({ titulo, items, oscuro = false }: Props) {
                             ))}
                         </div>
                     )}
+                    {total > 8 && (
+                        <p className={`mt-6 text-center text-sm ${oscuro ? "text-paper/60" : "text-ink/60"}`}>
+                            {actual + 1} / {total}
+                        </p>
+                    )}
                 </Reveal>
-
-                <div className="mt-12 flex justify-center">
-                    <CtaButton className="h-14 rounded-full px-8" />
-                </div>
             </div>
         </section>
     );
