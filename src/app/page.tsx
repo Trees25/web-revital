@@ -7,6 +7,7 @@ import { Diagnostico } from "@/components/sections/Diagnostico";
 import { Faq } from "@/components/sections/Faq";
 import { Footer } from "@/components/sections/Footer";
 import { casosPrincipales, casosFinales } from "@/data/testimonios";
+import { PruebasChat } from "@/components/sections/PruebasChat";
 
 const casos = [...casosFinales, ...casosPrincipales];
 
@@ -18,6 +19,7 @@ export default function Home() {
       <Problema />
       <Enfoque />
       <Testimonios titulo="Nuestros casos de éxito" items={casos} />
+      <PruebasChat />
       <Diagnostico />
       <Faq />
       <Footer />

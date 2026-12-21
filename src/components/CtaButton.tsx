@@ -1,4 +1,4 @@
-const NUMERO = "5491112345678"; //reemplazar por el número real
+const NUMERO = "5492645116448";
 const MENSAJE = "Hola, quiero agendar una consultoría";
 
 const href = `https://wa.me/${NUMERO}?text=${encodeURIComponent(MENSAJE)}`;

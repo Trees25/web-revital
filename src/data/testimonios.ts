@@ -16,17 +16,17 @@ y se muestran los dos. Si no quieres video, borra la línea videoId y listo.
 */
 
 export const casosPrincipales: Testimonio[] = [
-    { nombre: "Agostina", foto: "/testimonios/Agostina.png", ajuste: "contain" },
-    { nombre: "Fernando Garcia", foto: "/testimonios/FernandoGarcia.png", ajuste: "contain" },
-    { nombre: "Nahuel Meissl", foto: "/testimonios/NahuelMeissl.png" },
-    { nombre: "Marco Rampulla", foto: "/testimonios/MarcoRampullaFrente.png", posicion: "top" },
-    { nombre: "Leo", foto: "/testimonios/Leo.jpg", ajuste: "contain" },
-    { nombre: "Claudio Elizondo", foto: "/testimonios/ClaudioElizondo.png", ajuste: "contain" },
-    { nombre: "Cristian Apablaza", foto: "/testimonios/CristianApablaza.png", ajuste: "contain" },
-    { nombre: "Ernesto Piere", foto: "/testimonios/ErnestoPiere.png", ajuste: "contain" },
-    { nombre: "Tomas", foto: "/testimonios/Tomas.jpg", posicion: "top" },
-    { nombre: "Valentina", foto: "/testimonios/Valentina.jpg", ajuste: "contain" },
-    { nombre: "Gustavo", foto: "/testimonios/Gustavo.jpg", ajuste: "contain" },
+    { nombre: "Agostina", rol: "Cliente", foto: "/testimonios/Agostina.png", ajuste: "contain" },
+    { nombre: "Valentina", rol: "Cliente", foto: "/testimonios/Valentina.jpg", ajuste: "contain" },
+    { nombre: "Fernando Garcia", rol: "Cliente", foto: "/testimonios/FernandoGarcia.png", ajuste: "contain" },
+    { nombre: "Nahuel Meissl", rol: "Cliente", foto: "/testimonios/NahuelMeissl.png", ajuste: "contain" },
+    { nombre: "Marco Rampulla", rol: "Cliente", foto: "/testimonios/MarcoRampullaFrente.png", ajuste: "contain" },
+    { nombre: "Leo", rol: "Cliente", foto: "/testimonios/Leo.jpg", ajuste: "contain" },
+    { nombre: "Claudio Elizondo", rol: "Cliente", foto: "/testimonios/ClaudioElizondo.png", ajuste: "contain" },
+    { nombre: "Cristian Apablaza", rol: "Cliente", foto: "/testimonios/CristianApablaza.png", ajuste: "contain" },
+    { nombre: "Ernesto Piere", rol: "Cliente", foto: "/testimonios/ErnestoPiere.png", ajuste: "contain" },
+    { nombre: "Tomas", rol: "Cliente", foto: "/testimonios/Tomas.jpg", posicion: "top" },
+    { nombre: "Gustavo", rol: "Cliente", foto: "/testimonios/Gustavo.jpg", ajuste: "contain" },
 ];
 
 export const casosFinales: Testimonio[] = [

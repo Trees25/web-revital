@@ -6,10 +6,10 @@ const inter = Inter({ subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
-  title: "Revital | Consultoría gratuita",
+  title: "Revital90",
   description: "Agenda tu consultoría gratuita y recibe tu diagnóstico inicial.",
   openGraph: {
-    title: "Revital | Consultoría gratuita",
+    title: "Revital90",
     description: "Agenda tu consultoría gratuita y recibe tu diagnóstico inicial.",
     images: ["/og.jpg"], // imagen de 1200x630 en /public
     locale: "es_ES",
