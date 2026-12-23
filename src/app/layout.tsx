@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import Script from "next/script";
 
 const inter = Inter({ subsets: ["latin"], display: "swap" });
 
@@ -30,6 +31,18 @@ export default function RootLayout({
     <html lang="es">
       <body className={`${inter.className} antialiased`}>
         {children}
+        <body className={`${inter.className} antialiased`}>
+          {children}
+          <link
+            rel="stylesheet"
+            href="https://assets.calendly.com/assets/external/widget.css"
+            precedence="default"
+          />
+          <Script
+            src="https://assets.calendly.com/assets/external/widget.js"
+            strategy="lazyOnload"
+          />
+        </body>
       </body>
     </html>
   );
